@@ -134,6 +134,7 @@ h1 {
   .container {
     padding: 5.6rem;
     width: 84rem;
+    border-bottom-right-radius: 20rem;
   }
   .birthday {
     display: grid;
@@ -141,7 +142,7 @@ h1 {
     column-gap: 3.2rem;
     row-gap: 0.8rem;
   }
-  .birthday-label {
+  label {
     font-size: 1.4rem;
   }
   input {
@@ -156,7 +157,7 @@ h1 {
   }
   .button-area {
     justify-content: end;
-    margin-top: 0;
+    margin-top: -0.5;
   }
   .submit-button {
     cursor: pointer;
