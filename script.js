@@ -22,7 +22,7 @@ const today = new Date();
 const animateResult = (resultLable, finalResult) => {
   const timeToStop = finalResult * 100;
 
-  let count = 1;
+  let count = 0;
 
   const animate = setInterval(() => {
     count += 1;
@@ -109,6 +109,6 @@ const calculateAge = () => {
   });
 };
 
-calcButton.addEventListener("click", (event) => {
+calcButton.addEventListener("click", () => {
   calculateAge();
 });
