@@ -1,0 +1,177 @@
+/* root */
+:root {
+  --Purple-500: hsl(259, 100%, 65%);
+  --Red-400: hsl(0, 100%, 67%);
+  --White: hsl(0, 100%, 100%);
+  --Grey-100: hsl(0, 0%, 94%);
+  --Grey-200: hsl(0, 0%, 86%);
+  --Grey-500: hsl(0, 1%, 44%);
+  --Black: hsl(0, 0%, 0%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  display: grid;
+  font-family: "Poppins", sans-serif;
+  background-color: var(--Grey-100);
+  min-height: 100vh;
+  position: relative;
+  place-content: center;
+}
+
+.container {
+  background-color: var(--White);
+  padding: 2.5rem;
+  padding-bottom: 4.7rem;
+  border-radius: 2.5rem 2.5rem 9.5rem 2.5rem;
+}
+
+.birthday {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 1.5rem;
+  row-gap: 0.4rem;
+}
+
+label {
+  color: var(--Grey-500);
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  letter-spacing: 0.4rem;
+  font-weight: 700;
+}
+
+input {
+  height: 5.4rem;
+  width: 100%;
+  max-width: 8.8rem;
+  border: 0.1rem solid var(--Grey-200);
+  border-radius: 1rem;
+  padding-left: 1.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: inherit;
+}
+
+small {
+  font-size: 0.8rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--Red-400);
+}
+.red-color {
+  color: var(--Red-400);
+}
+
+.red-border {
+  border-color: var(--Red-400);
+}
+.button-area {
+  display: flex;
+  justify-content: center;
+  margin-top: 3.2rem;
+}
+
+.submit-button {
+  background-color: var(--Purple-500);
+  cursor: pointer;
+  height: 6.2rem;
+  width: 6.2rem;
+  border: none;
+  border-radius: 50%;
+  background-image: url("./assets/images/icon-arrow.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 40%;
+  margin-bottom: -3.1rem;
+  transition: 0.3s;
+  &:hover {
+    background-color: var(--Black);
+  }
+}
+
+hr {
+  background-color: var(--Grey-200);
+  border: none;
+  height: 0.1rem;
+  margin-bottom: 5.3rem;
+}
+
+h1 {
+  font-style: italic;
+  font-size: 5.5rem;
+  font-weight: 800;
+  line-height: 6.2rem;
+}
+
+.result-section span {
+  color: var(--Purple-500);
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+@media (min-width: 770px) {
+  .container {
+    padding: 5.6rem;
+    width: 84rem;
+  }
+  .birthday {
+    display: grid;
+    grid-template-columns: repeat(3, 160px);
+    column-gap: 3.2rem;
+    row-gap: 0.8rem;
+  }
+  .birthday-label {
+    font-size: 1.4rem;
+  }
+  input {
+    height: 7.2rem;
+    max-width: 16rem;
+    padding-left: 2.4rem;
+    font-size: 3.2rem;
+  }
+  .error-label {
+    font-size: 1.4rem;
+    font-weight: 400;
+  }
+  .button-area {
+    justify-content: end;
+    margin-top: 0;
+  }
+  .submit-button {
+    cursor: pointer;
+    height: 9.5rem;
+    width: 9.5rem;
+    background-size: 50%;
+    margin-bottom: -4.7rem;
+  }
+  hr {
+    margin-bottom: 4.5rem;
+  }
+  h1 {
+    font-size: 10rem;
+    font-weight: 800;
+    line-height: 11.5rem;
+  }
+}
