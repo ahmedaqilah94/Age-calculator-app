@@ -140,7 +140,6 @@ h1 {
     display: grid;
     grid-template-columns: repeat(3, 160px);
     column-gap: 3.2rem;
-    row-gap: 0.8rem;
   }
   label {
     font-size: 1.4rem;
