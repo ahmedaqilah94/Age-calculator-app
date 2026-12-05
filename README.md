@@ -36,7 +36,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here]([https://github.com/ahmedaqilah94/Age-calculator-app])
+- Solution URL: [https://github.com/ahmedaqilah94/Age-calculator-app]
 - Live Site URL: [Add live site URL here]([https://ahmedaqilah94.github.io/Age-calculator-app/])
 
 ## My process
